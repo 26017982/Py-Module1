@@ -10,8 +10,8 @@ To write a Python program that prints the characters 'T' and 'a' using character
 5. Stop the program.
 Print the character 'T'.
 Print the character 'a'.
-```
 ## 🧾 Program
+```
 print('T')
 print('a')
 ```
