@@ -19,7 +19,8 @@ print("True * True =", True * True)
 print("False - True =", False - True)
 ```
 ## Output
-![Uploading Screenshot 2026-12-20 192606.png…]()
+<img width="1430" height="290" alt="image" src="https://github.com/user-attachments/assets/4c19db5b-3c7a-4460-8c0c-929df6c6d730" />
+
 
 ## Result
 
