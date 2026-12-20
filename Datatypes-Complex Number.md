@@ -10,6 +10,7 @@ Print the real part of x using x.real.
 Print the imaginary part of x using x.imag.
 
 ## 💻 Program
+```
 a = int(input("Enter the real part: "))
 b = int(input("Enter the imaginary part: "))
 x = complex(a, b)
@@ -17,7 +18,7 @@ x = complex(a, b)
 print("Complex number:", x)
 print("Real part:", x.real)
 print("Imaginary part:", x.imag)
-
+```
 ## Output
 <img width="1073" height="111" alt="Screenshot 2026-12-20 202002" src="https://github.com/user-attachments/assets/a233a9c8-b6d7-4c58-9269-8bd98883203e" />
 ## Result
