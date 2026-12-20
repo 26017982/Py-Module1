@@ -2,11 +2,16 @@
 ## 🎯 Aim
 To write a Python program that prints the characters 'T' and 'a' using character literals.
 
-🧠 Algorithm
+## 🧠 Algorithm
+1. Start the program.
+2. Use the print() statement to print the character 'T'.
+3. Use the print() statement to print the character 'a'.
+4. Display both characters on separate lines.
+5. Stop the program.
 Print the character 'T'.
 Print the character 'a'.
 ```
-🧾 Program
+## 🧾 Program
 print('T')
 print('a')
 ```
