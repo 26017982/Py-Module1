@@ -21,9 +21,6 @@ print("False - True =", False - True)
 ## Output
 ![Uploading Screenshot 2026-12-20 192606.png…]()
 
-
-
-
 ## Result
 
 Thus, the Boolean and arithmetic expressions were successfully evaluated and executed.
