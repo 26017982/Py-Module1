@@ -23,6 +23,7 @@ print("False - True =", False - True)
 
 
 
+
 ## Result
 
 Thus, the Boolean and arithmetic expressions were successfully evaluated and executed.
